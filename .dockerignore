@@ -1,0 +1,17 @@
+.git
+.github
+.gitignore
+.env
+.env.*
+venv
+.venv
+logs
+data
+tests
+README.md
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.vscode
+.idea

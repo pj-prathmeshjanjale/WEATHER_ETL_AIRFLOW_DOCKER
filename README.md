@@ -115,16 +115,17 @@ pytest -v
 
 ## Screenshots
 
-Add screenshots in a `docs/screenshots/` folder and link them here:
+- **Airflow DAG Graph View:** *(shows the 4-task ETL flow)*
 
-- **Airflow DAG Graph View:** `docs/screenshots/airflow_graph.png` *(shows the 4-task ETL flow)*
+  ![Airflow DAG Graph View](docs/screenshots/airflow_graph.png)
+
 - **Airflow DAG Details:** *(shows green run history and durations)*
 
   ![Airflow DAG Details](docs/screenshots/airflow_details.png)
 
-- **PostgreSQL Output:** `docs/screenshots/postgres_query.png` *(shows rows in `weather_dw.latest_city_weather`)*
+- **PostgreSQL Output:** *(shows rows in `weather_dw.latest_city_weather`)*
 
-> Tip: Crop out local filesystem paths or personal account details before committing screenshots.
+  ![PostgreSQL Output](docs/screenshots/postgres_query.png)
 
 ## Roadmap / Cloud Extensions
 
